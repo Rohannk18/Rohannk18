@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Rohan M Naik
+# Rohan M Naik
 
 ### 💻 Software Engineer | Full-Stack Developer | SDE
 

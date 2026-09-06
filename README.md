@@ -1,132 +1,71 @@
 <div align="center">
 
-# Rohan M Naik
+<!-- HEADER -->
 
-### 💻 Software Engineer | Full-Stack Developer | SDE
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,50:0F172A,100:2563EB&text=ROHAN%20M%20NAIK&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descAlignY=60&descSize=19&animation=fadeIn" width="100%"/>
 
-Building practical, scalable applications with modern web technologies.
+<br>
 
-<p>
-  <a href="https://github.com/Rohannk18">GitHub</a> •
-  <a href="https://www.linkedin.com/in/rohan-naik-7a63b4298/">LinkedIn</a>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=750&height=50&lines=Software+Engineer+%7C+SDE;Full-Stack+Developer;React+%7C+TypeScript+%7C+Node.js;Backend+%7C+REST+APIs+%7C+Databases;Building+Real-World+Software" />
+
+<br><br>
+
+<a href="https://github.com/Rohannk18">
+<img src="https://img.shields.io/badge/GitHub-Rohannk18-0F172A?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:YOUR_EMAIL@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br><br>
+
+<img src="https://komarev.com/ghpvc/?username=Rohannk18&label=PROFILE%20VIEWS&color=2563EB&style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 🚀 About Me
+<!-- ABOUT -->
 
-I'm a Computer Science Engineer focused on **Software Development,
-Full-Stack Engineering and Backend Development**.
+## 👨‍💻 About Me
 
-- 💻 Building real-world full-stack applications
-- ⚛️ React.js + TypeScript + JavaScript
-- 🟢 Node.js + Express.js + REST APIs
-- 🗄️ PostgreSQL + MongoDB + SQL
-- ☕ Java | 🐍 Python
-- 🤖 Exploring Generative AI & LLM applications
-- 🧩 Interested in scalable backend architecture
-- 📍 Bengaluru, India
-- 🎯 Open to **SDE / Software Engineer opportunities**
+<table>
+<tr>
+<td width="60%" valign="top">
 
----
+### Hi, I'm Rohan 👋
 
-## 🛠️ Tech Stack
+I'm a **Computer Science Engineer** passionate about building reliable, scalable and user-focused software.
 
-### Languages
+I enjoy working across the complete software development lifecycle — from designing databases and APIs to building modern frontend applications and integrating complete backend systems.
 
-<p>
-<img src="https://skillicons.dev/icons?i=javascript,typescript,python,java,html,css" />
-</p>
+I'm particularly interested in **Software Engineering, Full-Stack Development, Backend Engineering and Product Development**.
 
-### Frontend & Backend
+<br>
 
-<p>
-<img src="https://skillicons.dev/icons?i=react,nodejs,express" />
-</p>
+🎯 **Currently looking for:** SDE / Software Engineer opportunities
 
-### Databases & Tools
+📍 **Location:** Bengaluru, India
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,git,github,vscode" />
-</p>
+🚀 **Goal:** Build impactful software and grow as a strong Software Engineer
 
----
+</td>
 
-## 🚀 Featured Projects
+<td width="40%" valign="top">
 
-### 🏢 ERP System
-
-A full-stack enterprise resource planning platform designed to
-manage business workflows and operations.
-
-**Tech Stack**
-
-`React` `TypeScript` `Node.js` `Express.js` `SQL`
-
-**Focus Areas**
-
-- Role-based access
-- Business workflows
-- Centralized data management
-- REST APIs
-- Modular architecture
-
-🔗 **[View ERP Project](https://github.com/Rohannk18/ERP)**
-
----
-
-### 🛒 E-Commerce Platform
-
-A production-style full-stack e-commerce application built with
-modern frontend and backend technologies.
-
-**Tech Stack**
-
-`React` `TypeScript` `Node.js` `Express.js` `Prisma` `PostgreSQL`
-
-**Highlights**
-
-- 🔐 JWT authentication & RBAC
-- 🛍️ Product & inventory management
-- 💳 Checkout workflows
-- 📦 Order state management
-- ⚡ Atomic database transactions
-- 🔌 REST API architecture
-
-🔗 **[View E-Commerce Project](https://github.com/Rohannk18/E-Commerce)**
-
----
-
-### 💼 Job Application Platform
-
-A web application focused on simplifying job discovery and
-application management.
-
-**Tech Stack**
-
-`React` `JavaScript` `Node.js` `Express.js`
-
-**Focus Areas**
-
-- Job discovery
-- Application management
-- User workflows
-- API integration
-- Responsive UI
-
-🔗 **[View Job-App Project](https://github.com/Rohannk18/Job-App)**
-
----
-
-## 🧠 Engineering Snapshot
+### ⚡ Quick Snapshot
 
 ```text
-Frontend        → React.js, TypeScript, JavaScript
-Backend         → Node.js, Express.js, REST APIs
-Databases       → PostgreSQL, MongoDB, SQL
-Languages       → Java, Python, JavaScript, TypeScript
-ORM             → Prisma
-Development     → Git, GitHub, VS Code
-AI              → Generative AI, LLMs
+💻 Software Development
+⚛️ Full-Stack Engineering
+🔌 REST API Development
+🗄️ Database Design
+🏗️ Backend Architecture
+🧩 Problem Solving
+🤖 Generative AI
+🚀 Product Engineering

@@ -15,7 +15,7 @@
 </a>
 
 <a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://www.linkedin.com/in/rohan-naik-785033353/)"/>
 </a>
 
 <a href="mailto:YOUR_EMAIL@gmail.com">
